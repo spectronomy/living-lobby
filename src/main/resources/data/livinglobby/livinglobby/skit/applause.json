@@ -1,0 +1,8 @@
+{
+  "cast": "pair",
+  "length": 170,
+  "beats": [
+    {"at": 0, "gesture": "cheer", "balloon": "note"},
+    {"at": 20, "who": "others", "gesture": "clap", "toward": "a", "balloon": "note", "stagger": 6}
+  ]
+}

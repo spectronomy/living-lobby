@@ -1,0 +1,38 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "Spectronomy Mod Permissions License 1.0 (SMPL 1.0)"
+
+[[mods]]
+modId = "livinglobby"
+version = "${version}"
+displayName = "Living Lobby"
+authors = "spectronomy"
+description = '''Friends gather at the world's spawn before the host starts the adventure.'''
+
+[[dependencies.livinglobby]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.livinglobby]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.livinglobby]]
+modId = "cuelib"
+mandatory = true
+versionRange = "[0.2.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.livinglobby]]
+modId = "yet_another_config_lib_v3"
+mandatory = false
+versionRange = "[3.6,)"
+ordering = "NONE"
+side = "CLIENT"

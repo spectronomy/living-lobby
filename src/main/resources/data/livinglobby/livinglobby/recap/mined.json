@@ -1,0 +1,5 @@
+{
+  "stats": ["minecraft:mined/*"],
+  "icon": "minecraft:iron_pickaxe",
+  "order": 10
+}

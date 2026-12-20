@@ -1,0 +1,66 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "Spectronomy Mod Permissions License 1.0 (SMPL 1.0)"
+
+[[mods]]
+modId = "livinglobby"
+version = "${version}"
+displayName = "Living Lobby"
+authors = "spectronomy"
+description = '''A new world starts in a lobby at its spawn: friends gather, the camera looks around, and the host holds a button to begin.'''
+
+[[mixins]]
+config = "livinglobby.mixins.json"
+
+[[dependencies.livinglobby]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.livinglobby]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.livinglobby]]
+modId = "cuelib"
+type = "required"
+versionRange = "[0.2.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+# the settings screen with pictures; without it, neoforge's own
+[[dependencies.livinglobby]]
+modId = "yet_another_config_lib_v3"
+type = "optional"
+versionRange = "[3.6,)"
+ordering = "NONE"
+side = "CLIENT"
+
+# simple voice chat: a speaker by the name of whoever talks in the lobby, and one group for everyone in it
+[[dependencies.livinglobby]]
+modId = "voicechat"
+type = "optional"
+versionRange = "*" # its version starts with the game's (1.21.1-2.6.27): a range on 2.x would turn it away
+ordering = "NONE"
+side = "BOTH"
+
+# emotecraft: its menu opens in the lobby, and the skits leave whoever plays one of its emotes alone
+[[dependencies.livinglobby]]
+modId = "emotecraft"
+type = "optional"
+versionRange = "*"
+ordering = "NONE"
+side = "BOTH"
+
+# neo origins: its pick opens over the lobby, and the start waits till everyone's made it
+[[dependencies.livinglobby]]
+modId = "neoorigins"
+type = "optional"
+versionRange = "*"
+ordering = "NONE"
+side = "SERVER"

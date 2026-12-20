@@ -1,0 +1,10 @@
+{
+  "cast": "pair",
+  "length": 170,
+  "beats": [
+    {"at": 0, "gesture": "wink", "toward": "b", "balloon": "wink"},
+    {"at": 28, "who": "b", "gesture": "surprise", "toward": "a", "balloon": "exclaim"},
+    {"at": 55, "who": "b", "gesture": "laugh", "toward": "a", "balloon": "heart"},
+    {"at": 75, "gesture": "cheer", "balloon": "note"}
+  ]
+}

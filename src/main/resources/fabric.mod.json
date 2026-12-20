@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "livinglobby",
+  "version": "${version}",
+  "name": "Living Lobby",
+  "description": "A new world starts in a lobby at its spawn: friends gather, the camera looks around, and the host holds a button to begin.",
+  "authors": ["spectronomy"],
+  "license": "Spectronomy Mod Permissions License 1.0 (SMPL 1.0)",
+  "environment": "*",
+  "entrypoints": {
+    "modmenu": ["dev.spectronomy.livinglobby.client.LegacyModMenu"],
+    "main": ["dev.spectronomy.livinglobby.LivingLobby"],
+    "client": ["dev.spectronomy.livinglobby.client.LivingLobbyClient"],
+    "voicechat": ["dev.spectronomy.livinglobby.VoicePlugin"]
+  },
+  "mixins": ["livinglobby.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16",
+    "minecraft": "${mc}",
+    "fabric-api": "*",
+    "cuelib": ">=0.2.1",
+    "forgeconfigapiport": "${fcap}"
+  },
+  "suggests": {
+    "yet_another_config_lib_v3": ">=3.6",
+    "voicechat": "*"
+  }
+}

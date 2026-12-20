@@ -1,0 +1,7 @@
+{
+  "cast": "solo",
+  "length": 100,
+  "beats": [
+    {"at": 0, "gesture": "cheer", "balloon": "note"}
+  ]
+}

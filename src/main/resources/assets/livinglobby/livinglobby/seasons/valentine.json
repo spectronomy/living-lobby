@@ -1,0 +1,13 @@
+{
+  "from": "02-12",
+  "to": "02-15",
+  "theme": {
+    "season": "#FFA8C8"
+  },
+  "particles": [
+    {"particle": "minecraft:heart", "per_second": 2, "radius": 6, "low": 1, "high": 3}
+  ],
+  "fireworks": [
+    {"shape": "star", "colors": [16738740, 16777215], "has_twinkle": true}
+  ]
+}

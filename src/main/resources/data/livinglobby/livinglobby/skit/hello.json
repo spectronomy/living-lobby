@@ -1,0 +1,8 @@
+{
+  "cast": "pair",
+  "length": 120,
+  "beats": [
+    {"at": 0, "gesture": "wave", "toward": "b", "balloon": "heart"},
+    {"at": 30, "who": "b", "gesture": "wave", "toward": "a", "balloon": "note"}
+  ]
+}

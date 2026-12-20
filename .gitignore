@@ -5,3 +5,8 @@ build/
 run/
 out/
 docs/example-addon/libs/
+/libs/
+/release/
+run-*/
+logs/
+__pycache__/

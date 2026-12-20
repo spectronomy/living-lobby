@@ -1,0 +1,15 @@
+{
+  "from": "12-20",
+  "to": "01-07",
+  "theme": {
+    "season": "#CFEAFF"
+  },
+  "particles": [
+    {"particle": "minecraft:snowflake", "per_second": 40, "radius": 8, "low": 0.5, "high": 6, "motion": [0, -0.04, 0], "spread": 0.01}
+  ],
+  "fireworks": [
+    {"shape": "large_ball", "colors": [15021365, 16765263], "fade_colors": [16777215], "has_twinkle": true},
+    {"shape": "star", "colors": [4431943, 16765263], "has_trail": true},
+    {"shape": "burst", "colors": [16777215, 15021365], "has_twinkle": true}
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "stats": ["minecraft:custom/minecraft:deaths"],
+  "icon": "minecraft:skeleton_skull",
+  "order": 40
+}

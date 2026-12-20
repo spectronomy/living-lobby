@@ -1,2 +1,6 @@
+* text=auto
+*.nbt binary
 docs/example-addon/gradlew text eol=lf
 docs/example-addon/gradlew.bat text eol=crlf
+/gradlew text eol=lf
+/gradlew.bat text eol=crlf

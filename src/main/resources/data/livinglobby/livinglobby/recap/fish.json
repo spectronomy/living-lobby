@@ -1,0 +1,5 @@
+{
+  "stats": ["minecraft:custom/minecraft:fish_caught"],
+  "icon": "minecraft:cod",
+  "order": 50
+}

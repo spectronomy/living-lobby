@@ -1,0 +1,8 @@
+{
+  "cast": "solo",
+  "length": 140,
+  "beats": [
+    {"at": 0, "gesture": "think", "balloon": "question"},
+    {"at": 70, "gesture": "nod", "balloon": "idea"}
+  ]
+}

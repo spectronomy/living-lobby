@@ -1,0 +1,12 @@
+{
+  "cast": "pair",
+  "length": 230,
+  "beats": [
+    {"at": 0, "gesture": "wink", "toward": "b", "balloon": "wink"},
+    {"at": 28, "who": "b", "gesture": "surprise", "toward": "a", "balloon": "exclaim"},
+    {"at": 60, "who": "b", "gesture": "shake", "toward": "a", "balloon": "no"},
+    {"at": 88, "who": "b", "gesture": "shoo", "toward": "a"},
+    {"at": 100, "gesture": "sulk", "toward": "b", "balloon": "gloom"},
+    {"at": 130, "who": "b", "gesture": "cross", "toward": "a", "balloon": "anger"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "action": "rps",
+  "gesture": "throw",
+  "balloon": "rock",
+  "order": 100
+}

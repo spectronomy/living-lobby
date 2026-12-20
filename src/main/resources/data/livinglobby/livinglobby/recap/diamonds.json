@@ -1,0 +1,5 @@
+{
+  "stats": ["minecraft:mined/minecraft:diamond_ore", "minecraft:mined/minecraft:deepslate_diamond_ore"],
+  "icon": "minecraft:diamond",
+  "order": 20
+}

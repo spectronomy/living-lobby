@@ -1,0 +1,11 @@
+{
+  "cast": "pair",
+  "length": 230,
+  "beats": [
+    {"at": 0, "gesture": "talk", "toward": "b"},
+    {"at": 35, "who": "b", "gesture": "shake", "toward": "a", "balloon": "no"},
+    {"at": 65, "gesture": "point", "toward": "b", "balloon": "anger"},
+    {"at": 90, "who": "b", "gesture": "cross", "toward": "a", "balloon": "anger"},
+    {"at": 125, "gesture": "sulk", "toward": "b", "balloon": "gloom"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  ${refmap}
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.spectronomy.livinglobby.mixin",
+  "compatibilityLevel": "${java_compat}",
+  "mixins": ["CommandsMixin", "PrimaryLevelDataAccessor"${legacy_mixins}],
+  "client": ["ChatComponentAccessor", "ClientLevelDataAccessor", "CreateWorldMixin", "EntityCullingMixin", "EntityRenderDispatcherMixin", "FontAccessor", "GameRendererAccessor", "GameRendererMixin", "LevelRendererMixin", "PlayerRendererMixin", "PostChainAccessor", "PostPassAccessor", "RenderChunkRegionMixin", "ScreenAccessor", "SodiumLevelSliceMixin", "SoundBufferLibraryMixin", "SoundManagerMixin", "WidgetAccessor"${legacy_client_mixins}],
+  "injectors": { "defaultRequire": 1 }
+}

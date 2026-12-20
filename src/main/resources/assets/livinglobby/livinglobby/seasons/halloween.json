@@ -1,0 +1,16 @@
+{
+  "from": "10-25",
+  "to": "11-01",
+  "theme": {
+    "season": "#FFAA55",
+    "crown": "#FF9A3C"
+  },
+  "particles": [
+    {"particle": "minecraft:ash", "per_second": 30, "radius": 10, "low": 1, "high": 8},
+    {"particle": "minecraft:soul", "per_second": 3, "radius": 8, "low": 0.2, "high": 2, "motion": [0, 0.03, 0]}
+  ],
+  "fireworks": [
+    {"shape": "creeper", "colors": [16748341], "fade_colors": [8336314], "has_trail": true},
+    {"shape": "large_ball", "colors": [8336314, 16748341], "has_twinkle": true}
+  ]
+}

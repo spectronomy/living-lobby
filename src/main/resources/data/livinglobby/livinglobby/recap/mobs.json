@@ -1,0 +1,5 @@
+{
+  "stats": ["minecraft:custom/minecraft:mob_kills"],
+  "icon": "minecraft:iron_sword",
+  "order": 30
+}

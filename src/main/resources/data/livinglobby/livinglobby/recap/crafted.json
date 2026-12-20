@@ -1,0 +1,5 @@
+{
+  "stats": ["minecraft:crafted/*"],
+  "icon": "minecraft:crafting_table",
+  "order": 60
+}
