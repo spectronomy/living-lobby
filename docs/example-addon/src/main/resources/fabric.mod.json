@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "example_kits",
+  "version": "1.0.0",
+  "name": "Example Kits",
+  "description": "An example addon for Living Lobby: everyone picks a kit in the lobby, and the start waits till they have.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.kits.KitsFabric"],
+    "client": ["com.example.kits.KitsFabric"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16",
+    "fabric-api": "*",
+    "livinglobby": ">=0.1.1",
+    "cuelib": ">=0.2.1"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "example_kits.kits": "Kit",
+  "example_kits.kit.explorer": "Explorer",
+  "example_kits.kit.explorer.info": "A compass, a spyglass and an empty map",
+  "example_kits.kit.builder": "Builder",
+  "example_kits.kit.builder.info": "32 oak planks, a stone axe and 8 ladders",
+  "example_kits.kit.farmer": "Farmer",
+  "example_kits.kit.farmer.info": "16 wheat seeds, a stone hoe and 8 bone meal",
+  "example_kits.not_picked": "%s hasn't picked a kit yet"
+}

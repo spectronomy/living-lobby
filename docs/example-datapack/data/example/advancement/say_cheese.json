@@ -1,0 +1,6 @@
+{
+  "criteria": {
+    "photo": {"trigger": "livinglobby:photo"}
+  },
+  "rewards": {"experience": 10}
+}

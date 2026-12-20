@@ -1,0 +1,10 @@
+{
+  "example_kits.kits": "Набор",
+  "example_kits.kit.explorer": "Путешественник",
+  "example_kits.kit.explorer.info": "Компас, подзорная труба и пустая карта",
+  "example_kits.kit.builder": "Строитель",
+  "example_kits.kit.builder.info": "32 дубовые доски, каменный топор и 8 лестниц",
+  "example_kits.kit.farmer": "Фермер",
+  "example_kits.kit.farmer.info": "16 семян пшеницы, каменная мотыга и 8 костной муки",
+  "example_kits.not_picked": "%s: набор ещё не выбран"
+}

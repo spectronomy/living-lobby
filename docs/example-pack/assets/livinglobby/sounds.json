@@ -1,0 +1,6 @@
+{
+  "ui.click": {
+    "replace": true,
+    "sounds": [{"name": "minecraft:block.wooden_button.click_on", "type": "event"}]
+  }
+}

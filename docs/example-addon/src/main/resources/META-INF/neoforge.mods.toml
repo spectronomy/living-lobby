@@ -1,0 +1,24 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "example_kits"
+version = "1.0.0"
+displayName = "Living Lobby: Kits (example)"
+authors = "spectronomy"
+description = '''An example addon for Living Lobby: everyone picks a starter kit in the lobby before the host can start.'''
+
+[[dependencies.example_kits]]
+modId = "livinglobby"
+type = "required"
+versionRange = "[0.1.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.example_kits]]
+modId = "cuelib"
+type = "required"
+versionRange = "[0.2.1,)"
+ordering = "AFTER"
+side = "BOTH"

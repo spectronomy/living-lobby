@@ -1,0 +1,6 @@
+{
+  "gesture": "wink",
+  "balloon": "wink",
+  "order": 110,
+  "name": {"translate": "example.emote.wink", "fallback": "Wink"}
+}

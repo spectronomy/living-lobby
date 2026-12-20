@@ -1,0 +1,7 @@
+.gradle/
+.idea/
+*.iml
+build/
+run/
+out/
+docs/example-addon/libs/

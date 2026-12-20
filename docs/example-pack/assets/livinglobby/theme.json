@@ -1,0 +1,11 @@
+{
+  "text": "#FFE7B0",
+  "text_dim": "#E8D2A0",
+  "button_text": "#FFE7B0",
+  "button_text_highlighted": "#FFFFFF",
+  "button_text_disabled": "#99FFE7B0",
+  "start_text": "#FFE7B0",
+  "start_text_highlighted": "#FFFFFF",
+  "countdown": "#FFC266",
+  "name_saturation": 0.3
+}

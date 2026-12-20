@@ -1,0 +1,6 @@
+{
+  "criteria": {
+    "wink": {"trigger": "livinglobby:emote", "conditions": {"value": "example:wink"}}
+  },
+  "rewards": {"experience": 5}
+}

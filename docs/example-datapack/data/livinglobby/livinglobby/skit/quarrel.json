@@ -1,0 +1,4 @@
+{
+  "neoforge:conditions": [{"type": "neoforge:false"}],
+  "fabric:load_conditions": [{"condition": "fabric:not", "value": {"condition": "fabric:true"}}]
+}
