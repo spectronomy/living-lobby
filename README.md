@@ -12,7 +12,7 @@ Build add-ons, data packs, and resource packs for [Living Lobby](https://modrint
 
 The [API files](api/) include sources for reference and compile-only JARs for Living Lobby 0.1.1 and CueLib 0.2.1. The add-on example uses the included Gradle wrapper and API JARs to build. To run it in Minecraft, supply the matching full mods separately.
 
-See the [Living Lobby player guide](https://github.com/spectronomy/living-lobby-media/blob/main/wiki/README.md) for gameplay. Report add-on documentation or example issues in this repository. For bugs in the game mod, use the [Living Lobby issue tracker](https://github.com/spectronomy/living-lobby-media/issues).
+See the [Living Lobby player guide](docs/player-guide.md) for gameplay. Report add-on documentation or example issues in this repository. For bugs in the game mod, use the [Living Lobby issue tracker](https://github.com/spectronomy/living-lobby-media/issues).
 
 ## License
 
